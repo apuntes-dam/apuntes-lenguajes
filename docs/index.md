@@ -64,6 +64,14 @@ Cómo funciona un sistema operativo por dentro: procesos, estados y planificaci�
 <a class="lang-card" href="https://apuntes-dam.github.io/procesos-apuntes/"><svg viewBox="0 0 64 64"><g fill="#4db6ac"><rect x="14" y="4" width="4" height="9" rx="1"/><rect x="24" y="4" width="4" height="9" rx="1"/><rect x="36" y="4" width="4" height="9" rx="1"/><rect x="46" y="4" width="4" height="9" rx="1"/><rect x="14" y="51" width="4" height="9" rx="1"/><rect x="24" y="51" width="4" height="9" rx="1"/><rect x="36" y="51" width="4" height="9" rx="1"/><rect x="46" y="51" width="4" height="9" rx="1"/><rect x="4" y="14" width="9" height="4" rx="1"/><rect x="4" y="24" width="9" height="4" rx="1"/><rect x="4" y="36" width="9" height="4" rx="1"/><rect x="4" y="46" width="9" height="4" rx="1"/><rect x="51" y="14" width="9" height="4" rx="1"/><rect x="51" y="24" width="9" height="4" rx="1"/><rect x="51" y="36" width="9" height="4" rx="1"/><rect x="51" y="46" width="9" height="4" rx="1"/></g><rect x="11" y="11" width="42" height="42" rx="6" fill="#00796b"/><rect x="19" y="19" width="26" height="26" rx="3" fill="#004d40"/><path fill="none" stroke="#b2dfdb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M25 39V25l7 8 7-8v14"/></svg><strong>Procesos y planificación de la CPU</strong><span>Estados de un proceso, FCFS, SJF, prioridad, HRN, Round Robin y SRT, con simulador.</span></a>
 </div>
 
+## Exámenes
+
+Hojas de repaso, audiolibros y simuladores tipo test de las asignaturas, separados de los apuntes de cada lenguaje.
+
+<div class="lang-cards">
+<a class="lang-card" href="https://apuntes-dam.github.io/examenes/"><svg viewBox="0 0 64 64"><defs><linearGradient id="ex1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffcb73"/><stop offset="1" stop-color="#b45309"/></linearGradient></defs><rect x="14" y="8" width="36" height="48" rx="5" fill="none" stroke="url(#ex1)" stroke-width="4"/><rect x="24" y="4" width="16" height="9" rx="3" fill="url(#ex1)"/><path d="M22 30l7 7 13-14" fill="none" stroke="url(#ex1)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><g stroke="url(#ex1)" stroke-width="3" stroke-linecap="round"><path d="M22 46h20"/><path d="M22 52h14"/></g></svg><strong>Exámenes</strong><span>Hojas de repaso, audiolibros y simuladores tipo test de todas las asignaturas, separados de los apuntes.</span></a>
+</div>
+
 !!! info "Antes de elegir"
     La teoría que no depende del lenguaje (qué es un algoritmo, el ciclo de desarrollo y el **pseudocódigo**) está en [Fundamentos](fundamentos.md).
 
